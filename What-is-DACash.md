@@ -4,7 +4,7 @@ It is a PoW/MN coin and it distributes block rewards this way:
 
 - Blocks 1-10000:  miner: 50 DAC, masternode: 0 DAC
 - Blocks 10001+:   miner: 50 DAC, masternode: 50 DAC (50%/50%)
-- Blocks 210000+:  reward decreases by 6.25% every 17600 blocks, so total emission in ~50,000,000 coins.
+- Blocks 210000+:  reward decreases by 6.25% every 17600 blocks, so total emission is ~50,000,000 coins.
 
 DACash does NOT have:
 - PoS (staking)
