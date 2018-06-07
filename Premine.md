@@ -1,0 +1,1 @@
+Overall premine info is available on [BitcoinTalk](https://bitcointalk.org/index.php?topic=4434617). It consists of 4 parts: development fund (exchanges, monitoring, etc) and investor parts. The latter are locked by an internal agreement until 2019. Then only 5% per month can be spent during next 6 months.
