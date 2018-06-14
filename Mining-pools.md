@@ -5,7 +5,6 @@
 * https://tnthash.fun/
 * https://eqpool.com/
 * http://zanpool.site/
-* https://weekendpool.net/
 * http://neopool.net/
 * https://ourpool.net/
 * https://cvmpool.pw/
