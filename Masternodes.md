@@ -11,5 +11,5 @@ Yes, but only using different IP addresses. Every masternode must have own IP ad
 Yes, some coins based on old codebase allow to run many masternodes on the same IP address. But we are based on new Dash code that disallows to run a masternode on a non-default port in the main network. Since the port must be the same, no way other than use different IP addresses. More details are in the [Dash documentation](https://www.dash.org/masternodes/): "a dedicated IP address" is the answer. We just follow Dash practices.
 
 ### Can I use the same (Windows, Mac, Linux) wallet for many masternodes?
-Sure. You can use the same wallet to control as many masternodes as you like. Just make sure that every line in the `masternode.conf` file has own alias, IP:port, private-key and tx hash+index. Actually, you may even send few 1000 collaterals with a single transaction to just one DACash address. They will have the same hash but different numeric indexes. That works just fine.
+Sure. You can use the same wallet to control as many masternodes as you like. Just make sure that every line in the `masternode.conf` file has own alias, IP:port, private-key and tx hash+index. Actually, you may even send few 1000 collaterals with a single transaction to few DACash addresses. They will have the same hash but different numeric indexes. That works just fine.
 
