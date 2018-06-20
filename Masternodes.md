@@ -13,3 +13,8 @@ Yes, some coins based on old codebase allow to run many masternodes on the same 
 ### Can I use the same (Windows, Mac, Linux) wallet for many masternodes?
 Sure. You can use the same wallet to control as many masternodes as you like. Just make sure that every line in the `masternode.conf` file has own alias, IP:port, private-key and tx hash+index. Actually, you may even send few 1000 collaterals with a single transaction to few DACash addresses. They will have the same hash but different numeric indexes. That works just fine.
 
+### My masternode started, but then expired. Why?
+After masternode started using a wallet, it must respond to external requests on IP:56000 address and port. You can check that the port is open using any port checker, for example, https://networkappers.com/tools/open-port-checker. Check port 56000 of your masternode IP. It must be open.
+
+### My masternode port is open, but it still does not start.
+To successfully start, a masternode first connects to itself. If you use router with port forwarding via [NAT](https://en.wikipedia.org/wiki/Network_address_translation), your externally forwarded IP:port may be unreachable from the internal network. That is, connection from outside will work, but from the inside (from masternode itself) won't. In this case the masternode won't start. It depends on the router and not always easy fixable. One of tricks in that case may be to connect external Ethernet directly to the machine with masternode to give it a real IP, and after start put a cable back to the router. Not convenient but at least something. Still, the best way is, of course, to use a VPS with a real IP.
