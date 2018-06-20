@@ -1,6 +1,8 @@
-In DACash blockchain, masternodes may be set up and enabled at any time. But to provide fair slow start not allowing few nodes to grab all rewards, masternode payments will be started only at block 10000 (around 17 days since blockchain start). Until that, they will receive exactly 0 coins. You may use that to verify that your masternodes work as they should.
+### Can I run masternode now, before the block 10000?
+In DACash blockchain, masternodes may be set up and enabled at any time. But to provide fair slow start not allowing few nodes to grab all rewards, masternode payments will be started only at block 10000 (around 17 days since blockchain start). Block reward will be increased to 100 at block 10000, so 50 coins will be paid to a miner, and another 50 to a masternode. We like miners heavily invested into ASIC hardware, and we aren't going to take their part from the total reward.
 
-[Here is](http://explorer.dacash.org/tx/922cd8748467984d3a9a358475e91c604c2edd0557527ce1d60785cac8a9c954) a randomly selected block award payment to a miner and a masternode before the masternode payment start block. This behaviour is by design, and block reward will be increased to 100 at block 10000, then 50 coins will be paid to a miner, and another 50 to a masternode.
+### Can I run few masternodes on the same VPS server? Can I use the same controlling wallet?
+Yes, but only using different IP addresses. Every masternode must have own IP address. So you have two options to run 2 masternodes: either you use two VPS servers with own IP addresses, or you can rent a single VPS, buy extra IP address for it and run both masternodes on the same machine, but using different IP addresses. Regardless of that, you can use the same Windows wallet to control as many masternodes as you like.
 
-We like miners heavily invested into ASIC hardware, and we aren't going to take their part from the total reward.
-
+### Can I run 5-6 masternodes on the same server with 60GB SSD and 4GB RAM?
+If coins are new and blockchains are not yet huge, you can run even up to 5-6 masternodes on a server with 512MB RAM, 20GB SSD, 2-4GB swap space and single CPU core. And with 4GB of RAM you can run much more. But if you run the same coin like DACash, you need different IP addresses for different masternodes, see the question above.
