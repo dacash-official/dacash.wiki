@@ -7,6 +7,9 @@ If coins are new and blockchains are not yet huge, you can run even up to 5-6 ma
 ### Can I run few masternodes on the same VPS server?
 Yes, but only using different IP addresses. Every masternode must have own IP address. So you have two options to run 2 masternodes: either you use two VPS servers with own IP addresses, or you can rent a single VPS, buy extra IP address for it and run both masternodes on the same machine, but using different IP addresses.
 
+### What VPS do you recommend for masternode?
+It is up to you, but we like [Vultr](https://www.vultr.com/?ref=7373697). You can rent up to 2 VPS servers in USA at $2.5/month (unlimited number in different countries starting from $5/month). You can also use templates to migrate or clone your servers, use any operating systems including your own ISO images, and many more. You pay on the 1st or each month and only for the time used. It's possible to install new server, play with it few hours and destroy it. You pay only for those hours, that makes it an ideal playground. You can get free bucks to play just for twitting about them. Try it, you will like it!
+
 ### I can run N masternodes for coin XXX on the same IP and different ports. Why DACash can't do this?
 Yes, some coins based on old codebase allow to run many masternodes on the same IP address. But we are based on new Dash code that disallows to run a masternode on a non-default port in the main network. Since the port must be the same, no way other than use different IP addresses. More details are in the [Dash documentation](https://www.dash.org/masternodes/): "a dedicated IP address" is the answer. We just follow Dash practices.
 
