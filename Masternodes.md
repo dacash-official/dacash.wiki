@@ -18,3 +18,18 @@ After masternode started using a wallet, it must respond to external requests on
 
 ### My masternode port is open, but it still does not start.
 To successfully start, a masternode first connects to itself. If you use router with port forwarding via [NAT](https://en.wikipedia.org/wiki/Network_address_translation), your externally forwarded IP:port may be unreachable from the internal network. That is, connection from outside will work, but from the inside (from masternode itself) won't. In this case the masternode won't start. It depends on the router and not always easy fixable. One of tricks in that case may be to connect external Ethernet directly to the machine with masternode to give it a real IP, and after start put a cable back to the router. Not convenient but at least something. Still, the best way is, of course, to use a VPS with a real IP.
+
+### My masternode says ENABLED in the wallet, but missing on explorer and never get paid?
+If something is/was wrong with the masternode parameters, the node may do not work. A wallet may think that all is fine, and masternode may even be enabled for long time, but it never receives rewards and is not in the list on the explorer. It may be due to invalid (mismatched) masternode signatures (masternode private keys), or wallet or VPS computer time is/was not perfectly in sync with the global time (maybe at the time of masternode start). In this case the masternode will be rejected by the network.
+
+To diagnose the issue you should ask someone to search their debug.log file and see if anything suspicious is there for your IP or transaction hash. For example, it could be like this:
+
+```
+CMasternodeBroadcast::CheckOutpoint -- Bad sigTime 1529468922 (15 conf block is at 1529470114) for Masternode 64b48...-1 12.34.56.78:56000
+```
+or
+```
+ERROR: CMasternodePaymentVote::CheckSignature -- Got bad Masternode payment signature, masternode=4acfa...-1, error: Keys don't match: pubkey=37d9d..., pubkeyFromSig=5f4958..., hash=f8d194..., vchSig=HLyBxX...9Srcg=
+```
+
+If others see such messages in their logs for your masternode, then you have to fix it. Check that your node time is set correctly and start it again. If still there are issues or you had bad signature, then redo `masternode genkey`, update on both sides and restart the masternode.
