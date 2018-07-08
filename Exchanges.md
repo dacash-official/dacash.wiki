@@ -1,4 +1,7 @@
-### Are you planning to be listed on exchanges?
+### Are you listed on any exchange?
+Yes, we are listed on BISQ. BISQ is a really decentralised exchange which uses Tor-encrypted peer-to-peer communications to protect your privacy and eliminate a single point of failure.
+
+### Are you planning to be listed on other exchanges?
 Yes, we are. Exchanges are an essential element of crypto currency infrastructure.
 
 ### What exchanges are you planning?
