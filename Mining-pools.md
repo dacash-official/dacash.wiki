@@ -5,7 +5,7 @@ We are not affiliated with nor endorse any particular pool.
 
 * http://hashfaster.com/
 * https://asiapool.trade/
-* https://tnthash.fun/
+* https://tnthash.club/
 * https://eqpool.com/
 * http://zanpool.site/
 * https://ourpool.net/
