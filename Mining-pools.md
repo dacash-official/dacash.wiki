@@ -11,8 +11,7 @@ We are not affiliated with nor endorse any particular pool.
 * https://ourpool.net/
 * https://cvmpool.pw/
 * https://minpool.net/
-* http://pool.osnwt.site/
-* https://www.super-miner.pro
+* https://www.super-miner.pro/
 
 Recently (after block 2950) some pools faced an issue that resulted in pool crashes. In cooperation with two pool operators was discovered that the issue is not with DACash code. It was with YIIMP pool stratum code that did not work correctly with DACash daemon. That bug was fixed by the YIIMP on the pool side. After stratum update pools resumed their operation.
 
