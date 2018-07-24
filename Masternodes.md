@@ -1,3 +1,6 @@
+### Do you have a masternode setup guide?
+Yes, here: https://github.com/dacash-official/dacash/wiki/Masternode-setup-guide
+
 ### Can I run masternode now, before the block 10000?
 In DACash blockchain, masternodes may be set up and enabled at any time. But to provide fair slow start not allowing few nodes to grab all rewards, masternode payments will be started only at block 10000 (around 17 days since blockchain start). Block reward will be increased to 100 at block 10000, so 50 coins will be paid to a miner, and another 50 to a masternode. We like miners heavily invested into ASIC hardware, and we aren't going to take their part from the total reward.
 
